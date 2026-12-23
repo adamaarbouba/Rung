@@ -7,7 +7,9 @@ use App\Middleware\AuthMiddleware;
 
 $request = $_SERVER["REQUEST_URI"];
 
-$script_name = '/Career_Link/';
+// Works whatever the project folder is called (Rung, Career_Link, ...).
+define('BASE_PATH', rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'])), '/'));
+$script_name = BASE_PATH . '/';
 
 $url = str_replace($script_name, '', $request);
 

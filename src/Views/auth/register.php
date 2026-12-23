@@ -99,7 +99,7 @@ $old = $_SESSION['old'] ?? [];
       </div>
     <?php endif; ?>
 
-    <form action="/Career_Link/register/post" method="POST" enctype="multipart/form-data" class="form-container" id="registerForm">
+    <form action="<?= BASE_PATH ?>/register/post" method="POST" enctype="multipart/form-data" class="form-container" id="registerForm">
 
       <label class="block text-sm font-medium text-slate-300 mb-3">I am a...</label>
       <div class="grid grid-cols-2 gap-3 mb-6">

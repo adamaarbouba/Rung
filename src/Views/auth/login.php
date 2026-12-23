@@ -72,7 +72,7 @@ $old = $_SESSION['old'] ?? [];
 <body>
 
   <nav class="absolute top-0 left-0 w-full p-6">
-    <a href="/Career_Link/" class="flex items-center gap-2 text-slate-300 hover:text-emerald-400 transition-colors w-fit">
+    <a href="<?= BASE_PATH ?>/" class="flex items-center gap-2 text-slate-300 hover:text-emerald-400 transition-colors w-fit">
       <span class="font-medium">← Back to Home</span>
     </a>
   </nav>
@@ -93,7 +93,7 @@ $old = $_SESSION['old'] ?? [];
         </div>
       <?php endif; ?>
 
-      <form action="/Career_Link/login/post" method="POST" class="form-container space-y-6">
+      <form action="<?= BASE_PATH ?>/login/post" method="POST" class="form-container space-y-6">
 
         <div>
           <label class="block text-sm font-medium text-slate-200 mb-2">Email Address</label>

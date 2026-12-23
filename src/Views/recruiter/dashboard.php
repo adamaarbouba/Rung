@@ -174,7 +174,7 @@
                     </button>
                 </div>
 
-                <form id="createJobForm" action="/Career_Link/recruiter/offer/save" method="POST" class="p-8 max-h-[80vh] overflow-y-auto modal-scroll">
+                <form id="createJobForm" action="<?= BASE_PATH ?>/recruiter/offer/save" method="POST" class="p-8 max-h-[80vh] overflow-y-auto modal-scroll">
 
                     <div class="mb-6">
                         <label class="block text-sm font-medium text-slate-300 mb-2">Job Title</label>
@@ -291,7 +291,7 @@
         searchInput.addEventListener('input', function() {
             const query = this.value.trim();
 
-            fetch(`/Career_Link/recruiter/offers/search?q=${encodeURIComponent(query)}`)
+            fetch(`<?= BASE_PATH ?>/recruiter/offers/search?q=${encodeURIComponent(query)}`)
                 .then(res => res.json())
                 .then(offers => {
                     offersTable.innerHTML = '';
