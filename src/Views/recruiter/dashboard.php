@@ -81,7 +81,7 @@
 
     <aside class="w-64 bg-slate-900 border-r border-slate-800 hidden md:flex flex-col">
         <div class="p-6">
-            <span class="text-xl font-bold tracking-tight text-white">Career<span class="text-emerald-400">Link</span></span>
+            <span class="text-xl font-bold tracking-tight text-white">Run<span class="text-emerald-400">g</span></span>
             <p class="text-xs text-slate-500 mt-1 uppercase tracking-wider">Recruiter Portal</p>
         </div>
         <nav class="flex-1 px-4 space-y-2 mt-4">

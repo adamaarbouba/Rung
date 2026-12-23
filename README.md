@@ -48,7 +48,7 @@
 Le projet suit une structure MVC stricte enrichie par des **Repositories** et des **Services**.
 
 ```text
-careerlink/
+rung/
 ├── src/
 │   ├── Config/                # Connexion BDD (Singleton)
 │   ├── Controllers/           # Logique de contrôle (Orchestration)

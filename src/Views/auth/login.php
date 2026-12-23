@@ -83,7 +83,7 @@ $old = $_SESSION['old'] ?? [];
 
       <div class="text-center mb-8">
         <h1 class="text-3xl font-bold text-slate-100">Welcome Back</h1>
-        <p class="text-slate-400 text-sm mt-2">Sign in to Career<span class="text-emerald-400">Link</span></p>
+        <p class="text-slate-400 text-sm mt-2">Sign in to Run<span class="text-emerald-400">g</span></p>
       </div>
 
       <?php if (!empty($errors)): ?>
