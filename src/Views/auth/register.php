@@ -10,7 +10,7 @@ $old = $_SESSION['old'] ?? [];
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CareerLink - Register</title>
+  <title>Rung - Register</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -86,7 +86,7 @@ $old = $_SESSION['old'] ?? [];
 <body class="flex items-center justify-center p-4">
 
   <div class="w-full max-w-lg">
-    <h1 class="text-3xl font-bold text-center text-slate-100 mb-8">Join CareerLink</h1>
+    <h1 class="text-3xl font-bold text-center text-slate-100 mb-8">Join Rung</h1>
 
     <?php if (!empty($errors)): ?>
       <div class="bg-red-500/10 border border-red-500 text-red-200 px-4 py-3 rounded mb-6 text-sm">

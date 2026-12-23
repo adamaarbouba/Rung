@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Career - CareerLink</title>
+    <title>My Career - Rung</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         :root { --color-bg-primary: #0f172a; --color-accent: #10b981; }
@@ -19,7 +19,7 @@
             <div class="flex items-center justify-between h-16">
                 <div class="flex items-center gap-2">
                     <div class="w-8 h-8 bg-emerald-500 rounded flex items-center justify-center font-bold text-slate-900">CL</div>
-                    <span class="font-bold">CareerLink</span>
+                    <span class="font-bold">Rung</span>
                 </div>
                 <div class="flex items-center gap-4">
                     <a href="#" class="text-emerald-400 text-sm font-medium">Find Jobs</a>
