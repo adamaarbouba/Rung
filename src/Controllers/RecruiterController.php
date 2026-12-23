@@ -30,7 +30,7 @@ class RecruiterController
         session_start();
 
         if (!isset($_SESSION['user_id']) || $_SESSION['role'] !== 'recruiter') {
-            header('Location: /login');
+            header('Location: ' . BASE_PATH . '/login');
             exit;
         }
 
@@ -72,12 +72,12 @@ class RecruiterController
         session_start();
 
         if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-            header('Location: /recruiter/dashboard');
+            header('Location: ' . BASE_PATH . '/recruiter/dashboard');
             exit;
         }
 
         if ($_SESSION['role'] !== 'recruiter') {
-            header('Location: /login');
+            header('Location: ' . BASE_PATH . '/login');
             exit;
         }
 
@@ -90,7 +90,7 @@ class RecruiterController
             ]
         );
 
-        header('Location: /recruiter/dashboard');
+        header('Location: ' . BASE_PATH . '/recruiter/dashboard');
         exit;
     }
 }
