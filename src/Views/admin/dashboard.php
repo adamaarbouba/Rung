@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Dashboard - CareerLink</title>
+    <link rel="icon" type="image/svg+xml" href="<?= BASE_PATH ?>/favicon.svg">
+    <title>Admin Dashboard - Rung</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         /* Reuse your Theme Variables */
@@ -18,7 +19,7 @@
     <aside class="w-64 bg-slate-900 border-r border-slate-800 hidden md:flex flex-col">
         <div class="p-6 flex items-center gap-2">
             <div class="w-8 h-8 bg-emerald-500 rounded flex items-center justify-center font-bold text-slate-900">CL</div>
-            <span class="text-xl font-bold tracking-tight">Career<span class="text-emerald-400">Link</span></span>
+            <span class="text-xl font-bold tracking-tight">Run<span class="text-emerald-400">g</span></span>
         </div>
 
         <nav class="flex-1 px-4 space-y-2 mt-4">

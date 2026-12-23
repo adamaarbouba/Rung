@@ -10,7 +10,8 @@ $old = $_SESSION['old'] ?? [];
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CareerLink - Login</title>
+  <link rel="icon" type="image/svg+xml" href="<?= BASE_PATH ?>/favicon.svg">
+  <title>Rung - Login</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -72,7 +73,7 @@ $old = $_SESSION['old'] ?? [];
 <body>
 
   <nav class="absolute top-0 left-0 w-full p-6">
-    <a href="/Career_Link/" class="flex items-center gap-2 text-slate-300 hover:text-emerald-400 transition-colors w-fit">
+    <a href="<?= BASE_PATH ?>/" class="flex items-center gap-2 text-slate-300 hover:text-emerald-400 transition-colors w-fit">
       <span class="font-medium">← Back to Home</span>
     </a>
   </nav>
@@ -82,7 +83,7 @@ $old = $_SESSION['old'] ?? [];
 
       <div class="text-center mb-8">
         <h1 class="text-3xl font-bold text-slate-100">Welcome Back</h1>
-        <p class="text-slate-400 text-sm mt-2">Sign in to Career<span class="text-emerald-400">Link</span></p>
+        <p class="text-slate-400 text-sm mt-2">Sign in to Run<span class="text-emerald-400">g</span></p>
       </div>
 
       <?php if (!empty($errors)): ?>
@@ -93,7 +94,7 @@ $old = $_SESSION['old'] ?? [];
         </div>
       <?php endif; ?>
 
-      <form action="/Career_Link/login/post" method="POST" class="form-container space-y-6">
+      <form action="<?= BASE_PATH ?>/login/post" method="POST" class="form-container space-y-6">
 
         <div>
           <label class="block text-sm font-medium text-slate-200 mb-2">Email Address</label>

@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recruiter Dashboard - CareerLink</title>
+    <link rel="icon" type="image/svg+xml" href="<?= BASE_PATH ?>/favicon.svg">
+    <title>Recruiter Dashboard - Rung</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         :root {
@@ -80,7 +81,7 @@
 
     <aside class="w-64 bg-slate-900 border-r border-slate-800 hidden md:flex flex-col">
         <div class="p-6">
-            <span class="text-xl font-bold tracking-tight text-white">Career<span class="text-emerald-400">Link</span></span>
+            <span class="text-xl font-bold tracking-tight text-white">Run<span class="text-emerald-400">g</span></span>
             <p class="text-xs text-slate-500 mt-1 uppercase tracking-wider">Recruiter Portal</p>
         </div>
         <nav class="flex-1 px-4 space-y-2 mt-4">
@@ -174,7 +175,7 @@
                     </button>
                 </div>
 
-                <form id="createJobForm" action="/Career_Link/recruiter/offer/save" method="POST" class="p-8 max-h-[80vh] overflow-y-auto modal-scroll">
+                <form id="createJobForm" action="<?= BASE_PATH ?>/recruiter/offer/save" method="POST" class="p-8 max-h-[80vh] overflow-y-auto modal-scroll">
 
                     <div class="mb-6">
                         <label class="block text-sm font-medium text-slate-300 mb-2">Job Title</label>
@@ -291,7 +292,7 @@
         searchInput.addEventListener('input', function() {
             const query = this.value.trim();
 
-            fetch(`/Career_Link/recruiter/offers/search?q=${encodeURIComponent(query)}`)
+            fetch(`<?= BASE_PATH ?>/recruiter/offers/search?q=${encodeURIComponent(query)}`)
                 .then(res => res.json())
                 .then(offers => {
                     offersTable.innerHTML = '';

@@ -23,7 +23,7 @@ class CandidateController
     {
         session_start();
         if (!isset($_SESSION['user_id']) || $_SESSION['role'] !== 'candidate') {
-            header('Location: /login');
+            header('Location: ' . BASE_PATH . '/login');
             exit;
         }
 
@@ -53,7 +53,7 @@ class CandidateController
 
         // Security Check
         if ($_SESSION['role'] !== 'candidate') {
-            header('Location: /login');
+            header('Location: ' . BASE_PATH . '/login');
             exit;
         }
 
@@ -74,7 +74,7 @@ class CandidateController
         }
 
         // Go back to dashboard
-        header('Location: /candidate/dashboard');
+        header('Location: ' . BASE_PATH . '/candidate/dashboard');
         exit;
     }
 }

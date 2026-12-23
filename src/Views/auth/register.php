@@ -10,7 +10,8 @@ $old = $_SESSION['old'] ?? [];
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CareerLink - Register</title>
+  <link rel="icon" type="image/svg+xml" href="<?= BASE_PATH ?>/favicon.svg">
+  <title>Rung - Register</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -86,7 +87,7 @@ $old = $_SESSION['old'] ?? [];
 <body class="flex items-center justify-center p-4">
 
   <div class="w-full max-w-lg">
-    <h1 class="text-3xl font-bold text-center text-slate-100 mb-8">Join CareerLink</h1>
+    <h1 class="text-3xl font-bold text-center text-slate-100 mb-8">Join Rung</h1>
 
     <?php if (!empty($errors)): ?>
       <div class="bg-red-500/10 border border-red-500 text-red-200 px-4 py-3 rounded mb-6 text-sm">
@@ -99,7 +100,7 @@ $old = $_SESSION['old'] ?? [];
       </div>
     <?php endif; ?>
 
-    <form action="/Career_Link/register/post" method="POST" enctype="multipart/form-data" class="form-container" id="registerForm">
+    <form action="<?= BASE_PATH ?>/register/post" method="POST" enctype="multipart/form-data" class="form-container" id="registerForm">
 
       <label class="block text-sm font-medium text-slate-300 mb-3">I am a...</label>
       <div class="grid grid-cols-2 gap-3 mb-6">

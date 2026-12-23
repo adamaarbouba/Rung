@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CareerLink - Find Your Future</title>
+    <link rel="icon" type="image/svg+xml" href="<?= BASE_PATH ?>/favicon.svg">
+    <title>Rung - Find Your Future</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         /* 🎨 THEME CONFIGURATION (Copied from Login) */
@@ -110,7 +111,7 @@
                             <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z" />
                         </svg>
                     </div>
-                    <span class="text-xl font-bold tracking-tight text-slate-100">Career<span class="text-emerald-400">Link</span></span>
+                    <span class="text-xl font-bold tracking-tight text-slate-100">Run<span class="text-emerald-400">g</span></span>
                 </div>
 
                 <div class="flex items-center gap-4">
@@ -257,14 +258,14 @@
                             <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z" />
                         </svg>
                     </div>
-                    <span class="text-slate-200 font-bold">CareerLink</span>
+                    <span class="text-slate-200 font-bold">Rung</span>
                 </div>
                 <div class="flex gap-6 text-sm text-slate-400">
                     <a href="Privacy" class="hover:text-emerald-400 transition-colors">Privacy</a>
                     <a href="Terms" class="hover:text-emerald-400 transition-colors">Terms</a>
                     <a href="Contact" class="hover:text-emerald-400 transition-colors">Contact</a>
                 </div>
-                <p class="text-xs text-slate-600">© 2026 SecureCore Architecture. All rights reserved.</p>
+                <p class="text-xs text-slate-600">© 2026 Rung. All rights reserved.</p>
             </div>
         </div>
     </footer>

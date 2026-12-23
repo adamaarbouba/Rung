@@ -54,7 +54,7 @@ class OfferController
             'category_id' => $category_id,
             'recruteur_id' => $_SESSION['user']['id'],
         ]);
-        header("Location: /Career_Link/recruiter/dashboard");
+        header("Location: " . BASE_PATH . "/recruiter/dashboard");
     }
 
     public function search()

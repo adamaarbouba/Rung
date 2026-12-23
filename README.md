@@ -1,7 +1,7 @@
-# 🚀 CareerLink - Plateforme de Recrutement
+# 🚀 Rung - Plateforme de Recrutement
 
 ## 📋 Description
-**CareerLink** est une plateforme de mise en relation entre candidats et recruteurs. Basée sur le noyau *SecureCore*, cette application étend l'architecture MVC pour inclure le **Repository Pattern**, garantissant une séparation stricte entre la logique métier et l'accès aux données.
+**Rung** est une plateforme de mise en relation entre candidats et recruteurs. Basée sur le noyau *SecureCore*, cette application étend l'architecture MVC pour inclure le **Repository Pattern**, garantissant une séparation stricte entre la logique métier et l'accès aux données.
 
 ---
 
@@ -48,7 +48,7 @@
 Le projet suit une structure MVC stricte enrichie par des **Repositories** et des **Services**.
 
 ```text
-careerlink/
+rung/
 ├── src/
 │   ├── Config/                # Connexion BDD (Singleton)
 │   ├── Controllers/           # Logique de contrôle (Orchestration)

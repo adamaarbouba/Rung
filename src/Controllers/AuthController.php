@@ -15,7 +15,7 @@ class AuthController
     {
         $this->authService = new AuthService();
 
-        $this->basePath = '/Career_Link';
+        $this->basePath = BASE_PATH;
     }
 
     public function login()
